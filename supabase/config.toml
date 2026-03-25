@@ -1,0 +1,7 @@
+project_id = "cobhungzmcycacuqgetj"
+
+[functions.classify-waste]
+verify_jwt = true
+
+[functions.classify-civic-issue]
+verify_jwt = true
